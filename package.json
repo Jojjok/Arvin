@@ -1,0 +1,25 @@
+{
+  "name": "arvin-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Arvin John C. Sison - IT Student",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo Opening portfolio... & start index.html",
+    "preview": "start index.html"
+  },
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "html",
+    "css",
+    "javascript",
+    "personal-website"
+  ],
+  "author": "Arvin John C. Sison <sison.arvinjohn@dnsc.edu.ph>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arvinjohnsison/portfolio"
+  },
+  "homepage": "https://arvinjohnsison.netlify.app"
+}

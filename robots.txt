@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arvinjohnsison.netlify.app/sitemap.xml
